@@ -20,19 +20,38 @@
    {
     "id": "com.xbsvcb.lyrics-extract",
     "name": "歌词提取",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "description": "从歌曲/人声里识别歌词，输出带时间轴的 LRC、TXT、SRT；自带页面（三语、文件浏览、实时进度）。创作者：3X科技 · DeepSeek（AI 协作）。",
     "author": "3X科技 · DeepSeek（AI 协作）",
-    "bundle_url": "https://github.com/3Xkeji/xb-svcb-lyrics-extract/releases/download/v1.6.0/xb-svcb-lyrics-extract.xbplugin",
+    "bundle_url": "https://github.com/3Xkeji/xb-svcb-lyrics-extract/releases/download/v1.6.1/xb-svcb-lyrics-extract.xbplugin",
     "homepage":"https://github.com/3Xkeji/xb-svcb-lyrics-extract"
   },
   {
-    "id": "com.xbsvcb.deepseek-chat",
-    "name": "DeepSeek 对话",
-    "version": "1.4.1",
-    "description": "用你自己的 DeepSeek API Key 在软件里聊天，可附带本地参考文件；回复自动带用量与余额估算。创作者：3X科技 · DeepSeek（AI 协作）。",
+    "id": "com.xbsvcb.lyrics-resing",
+    "name": "改词重唱",
+    "version": "2.3.1",
+    "description": "翻唱完之后，如果你想换一批词、还想让同一个声音模型再唱一遍，用这个",
     "author": "3X科技 · DeepSeek（AI 协作）",
-    "bundle_url": "https://github.com/3Xkeji/xb-svcb-deepseek-chat/releases/download/v1.4.1/xb-svcb-deepseek-chat.xbplugin"
+    "bundle_url": "https://github.com/3Xkeji/xb-svcb-lyrics-resing/releases/download/v2.3.1/xb-svcb-lyrics-resing.xbplugin",
+    "homepage":"https://github.com/3Xkeji/xb-svcb-lyrics-resing"
+  },
+  {
+    "id": "com.xbsvcb.bili-tv",
+    "name": "B 站电视",
+    "version": "3.0.0",
+    "description": "在 XB-SVCB 里看电视节目单：把 B 站网页上的排行、番剧、电影、纪录片、直播整理成一块“电视墙”，选好节目后用浏览器打开 B 站网页播放。只指向 B 站：插件只接受 / 域名，任何其它地址（YouTube、普通网页、 等）都会被拒绝",
+    "author": "3X科技 · DeepSeek（AI 协作）",
+    "bundle_url": "https://github.com/3Xkeji/xb-svcb-bili-tv/releases/download/v3.0.0/xb-svcb-bili-tv.xbplugin",
+    "homepage":"https://github.com/3Xkeji/xb-svcb-bili-tv"
+  },
+  {
+    "id": "com.xbsvcb.music-player",
+    "name": "音乐播放器",
+    "version": "3.0.0",
+    "description": "在本机播放音乐：播放列表、断点续播、倍速 / 循环 / 随机，还能读取和替换歌曲封面",
+    "author": "3X科技 · DeepSeek（AI 协作）",
+    "bundle_url": "https://github.com/3Xkeji/xb-svcb-music-player/releases/download/v2.0.0/xb-svcb-music-player.xbplugin",
+    "homepage":"https://github.com/3Xkeji/xb-svcb-music-player"
   }
   ]
 }
